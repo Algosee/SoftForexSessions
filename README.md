@@ -2,7 +2,7 @@
 
 A free, open-source C# session-overlay indicator for cTrader Desktop that helps traders recognize major forex sessions without manually adjusting for daylight saving.
 
-**Development status:** 0.1.0 preview source, not yet validated in cTrader Desktop. It is an informational chart overlay, not a trading bot. It does not open trades or make forecasts.
+**Development status:** 0.1.0 preview source. The project maintainer reports the latest indicator version builds and works in cTrader. The standalone calendar checks passed on Windows and Linux. Full desktop validation of every feature is still pending. It is an informational chart overlay, not a trading bot. It does not open trades or make forecasts.
 
 ## Features
 
@@ -70,7 +70,7 @@ The calendar portion is standalone C# and has a zero-external-dependency .NET 8 
 dotnet run --project tests/SessionCalendar.Tests.csproj
 ```
 
-The included CI workflow runs those checks on Windows and Linux after a push. It does not validate actual cTrader rendering or compile against cTrader's API.
+The included CI workflow runs those checks on Windows and Linux after a push. The [initial run](https://github.com/Algosee/SoftForexSessions/actions/runs/50474892923) passed on both platforms. It does not validate actual cTrader rendering or compile against cTrader's API.
 
 For the first release, follow [the manual validation checklist](TESTING.md) and confirm results on actual cTrader Desktop.
 
